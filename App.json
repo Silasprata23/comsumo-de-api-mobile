@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "PokéDex",
+    "slug": "pokedex-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#CC0000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mvp.pokedex"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#CC0000"
+      },
+      "package": "com.mvp.pokedex"
+    },
+    "web": {
+      "favicon": "./src/assets/images/favicon.png"
+    },
+    "fonts": [
+      {
+        "asset": "./src/assets/fonts/Poppins-Regular.ttf",
+        "fontFamily": "Poppins-Regular"
+      },
+      {
+        "asset": "./src/assets/fonts/Poppins-SemiBold.ttf",
+        "fontFamily": "Poppins-SemiBold"
+      },
+      {
+        "asset": "./src/assets/fonts/Poppins-Bold.ttf",
+        "fontFamily": "Poppins-Bold"
+      },
+      {
+        "asset": "./src/assets/fonts/Roboto-Regular.ttf",
+        "fontFamily": "Roboto-Regular"
+      }
+    ]
+  }
+}
